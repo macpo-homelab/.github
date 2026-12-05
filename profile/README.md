@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://raw.githubusercontent.com/macpo-homelab/.github/main/profile/macpo-homelab-logo-dunkel.png" width="140" alt="macpo-homelab Logo">
+  <img src="https://raw.githubusercontent.com/macpo-homelab/.github/main/profile/macpo-homelab-logo-dunkel.png" width="350" alt="macpo-homelab Logo">
 </p>
 <p align="center">
   Blueprints und Apps für <b>Home Assistant</b> aus meinem privaten Smart Home, zum Herunterladen und Mitbenutzen.
