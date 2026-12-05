@@ -7,32 +7,32 @@
 
 ---
 
-Hier veröffentliche ich Lösungen aus meinem Smart Home, die auch für andere nützlich sein können. Alles, was hier liegt, läuft bei mir selbst im Alltag.
+Here I share solutions from my smart home that might be useful to others. Everything you'll find here is something I actually use in my daily life.
 
 ### Apps
 
-In den Erweiterungen [ha-apps](https://github.com/macpo-homelab/ha-apps) ist unter anderem der Device Manager für die Einrichtung und Wartung von unter anderem Shellys enthalten, die ich vor allem für Rollläden im Einsatz habe.
+The [ha-apps](https://github.com/macpo-homelab/ha-apps) include, among other things, the Device Manager for setting up and maintaining devices such as Shellys, which I primarily use for roller shutters.
 
-[![Repository hinzufügen](https://my.home-assistant.io/badges/supervisor_add_addon_repository.svg)](https://my.home-assistant.io/redirect/supervisor_add_addon_repository/?repository_url=https%3A%2F%2Fgithub.com%2Fmacpo-homelab%2Fha-apps)
+[![Add Repository](https://my.home-assistant.io/badges/supervisor_add_addon_repository.svg)](https://my.home-assistant.io/redirect/supervisor_add_addon_repository/?repository_url=https%3A%2F%2Fgithub.com%2Fmacpo-homelab%2Fha-apps)
 
 ### Blueprints
 
-Mit den Blueprints löse ich häufige Anforderungen, für die ich keine oder nur nicht passende Lösungen (Blueprints) gefunden habe. Gerade die Rollladensteuerung ist ein schwieriges Thema, für das ich eine weitere Vorlage beisteuere.
+I use the blueprints to address common requirements for which I haven't found any solutions—or only solutions that aren't suitable. Roller shutter control, in particular, is a challenging topic, and I'm contributing another template for it.
 
-[![Blueprint importieren](https://my.home-assistant.io/badges/blueprint_import.svg)](https://my.home-assistant.io/redirect/blueprint_import/?blueprint_url=https%3A%2F%2Fgithub.com%2Fmacpo-homelab%2Fha-blueprints%2Fblob%2Fmain%2FBEISPIEL.yaml)
+[![Cover Automation (CA)](https://my.home-assistant.io/badges/blueprint_import.svg)](https://my.home-assistant.io/redirect/blueprint_import/?blueprint_url=https%3A%2F%2Fgithub.com%2Fmacpo-homelab%2Fha-blueprints%2Fblob%2Fmain%2Fblueprints%2Fcover_automation.yaml)
 
-Alternativ in Home Assistant unter **Einstellungen → Automationen & Szenen → Blueprints → Blueprint importieren** die URL der YAML-Datei einfügen.
+Alternatively, in Home Assistant, go to **Settings → Automations & Scenes → Blueprints → Import Blueprint** and enter the URL of the YAML file.
 
-### Feedback und Mitmachen
+### Feedback and Getting Involved
 
-- **Fehler gefunden oder eine Idee?** Eröffne gern ein [Issue](https://github.com/macpo-homelab/ha-blueprints/issues) im passenden Repository.
-- **Pull Requests** sind willkommen. Da die Entwicklung intern läuft, übernehme ich Änderungen von Hand und veröffentliche sie mit dem nächsten Release. Du wirst dabei natürlich erwähnt.
+- **Found a bug or have an idea?** Feel free to open an [issue](https://github.com/macpo-homelab/ha-blueprints/issues) in the appropriate repository.
+- **Pull requests** are welcome.
 
-Bitte hab Verständnis, dass dies ein privates Hobbyprojekt ist und Antworten etwas dauern können.
+Please understand that this is a private hobby project and responses may take some time.
 
-### Unterstützung
+### Support
 
-Wenn es Dir gefällt und/oder Zeit oder Nerve erspart hat, lass gerne ein ⭐ für das Repository da und unterstütze mich...
+If you like it and/or it saved you time or hassle, feel free to leave a ⭐ for the repository and support me...
 
 <p align="center">
   <a href="https://github.com/sponsors/macpo">
@@ -44,8 +44,8 @@ Wenn es Dir gefällt und/oder Zeit oder Nerve erspart hat, lass gerne ein ⭐ f�
   </a>
 </p>
 
+<p align="center"><sub>Built with ☕ and lots of YAML in my home lab</sub></p>
+
 ---
 
-<sub>Die Projekte stehen, soweit nicht anders angegeben, unter der MIT-Lizenz. Sie sind unabhängig und nicht mit Shelly Group, Nabu Casa / Home Assistant oder Deciso / OPNsense verbunden. Alle Marken gehören ihren Inhabern.</sub>
-
-<p align="center"><sub>Mit ☕ und viel YAML gebaut in meinem Homelab.</sub></p>
+<sub>Unless otherwise noted, the projects are licensed under the MIT License. They are independent and not affiliated with Shelly Group, Nabu Casa / Home Assistant, or Deciso / OPNsense. All trademarks are the property of their respective owners.</sub>
